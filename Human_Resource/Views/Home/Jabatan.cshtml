@@ -1,0 +1,106 @@
+﻿@*@{
+    ViewData["Title"] = "Master Data Pegawai";
+}
+<h1>@ViewData["Title"]</h1>
+  *@
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Master Data Jabatan";
+}
+
+<h1>Master Data Jabatan</h1>
+<br />
+
+<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#exampleModal">Add New Data</button>
+
+<br />
+<br />
+
+<table class="table table-bordered border-primary">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">ID Jab</th>
+            <th scope="col">Jabatan</th>
+            <th scope="col">Notes</th>
+            <th scope="col">Status</th>
+        </tr>
+    </thead>
+    <tbody class="table-group-divider">
+        <tr>
+            <th scope="row">1</th>
+            <td>STF</td>
+            <td>Staff</td>
+            <td></td>
+            <td>Aktif</td>
+        </tr>
+        <tr>
+            <th scope="row">2</th>
+            <td>SPV</td>
+            <td>Supervisor</td>
+            <td></td>
+            <td>Aktif</td>
+        </tr>
+        <tr>
+            <th scope="row">3</th>
+            <td>MGR</td>
+            <td>Manager</td>
+            <td></td>
+            <td>Aktif</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Add New Data</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label>ID Jab</label>
+                                <input type="text" class="form-control" name="dept_id" id="dept_id" value="">
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label>Jabatan</label>
+                                <input type="text" class="form-control" name="dept_name" id="dept_name" value="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label>Status</label>
+                                <select class="purpose form-control" name="status" id="status" style="width:100%">
+                                    <option value="active">Active</option>
+                                    <option value="unactive">Unactive</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label>Notes</label>
+                                <input type="text" class="form-control" name="notes" id="notes" value="">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" id="save" name="save" value="submit">Save</button>
+            </div>
+        </div>
+    </div>
+</div>

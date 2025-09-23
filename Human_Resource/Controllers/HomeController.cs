@@ -18,10 +18,21 @@ namespace Human_Resource.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Pegawai()
         {
             return View();
         }
+
+        public IActionResult Dept()
+        {
+            return View();
+        }
+
+        public IActionResult Jabatan()
+        {
+            return View();
+        }
+
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
